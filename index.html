@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Plant Recommendation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌱 Plant Recommendation System</h1>
+    <p class="subtitle">
+      Rule-Based JavaScript Project (Why ML is Needed Later)
+    </p>
+
+    <div class="form-group">
+      <label>Temperature (°C)</label>
+      <input type="number" id="temp" placeholder="e.g. 30">
+    </div>
+
+    <div class="form-group">
+      <label>Humidity (%)</label>
+      <input type="number" id="humidity" placeholder="e.g. 60">
+    </div>
+
+    <div class="form-group">
+      <label>Light Level</label>
+      <select id="light">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+    </div>
+
+    <button onclick="recommendPlant()">Recommend Plant</button>
+
+    <div id="result" class="result-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
